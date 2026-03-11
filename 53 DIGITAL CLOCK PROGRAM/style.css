@@ -1,0 +1,26 @@
+body{
+    background-image: url(cato.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+}
+#clock-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    border: 2px solid;
+
+}
+#clock{
+    font-family: monospace;
+    font-size:  6.5 rem;
+    font-weight:   bold;
+    text-align: center;
+    color: hsl(238, 61%, 70%);
+    backdrop-filter: blur(5 px);
+    background-color:hsl(0, 0%, 100%,0.1);
+    width:100%;
+}

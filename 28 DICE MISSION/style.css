@@ -1,0 +1,44 @@
+#container{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-size:2rem; /* rem r refers to the root of the div while em is percentage*/
+    font-weight: bold;
+}
+button{
+    font-size: 1.5rem;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: hsl(216, 46%, 52%);
+    color:aliceblue;
+    font-weight: bold;
+    cursor: pointer;
+
+} 
+button:hover{
+    background-color: antiquewhite;
+}
+button:active{
+    background-color: brown;
+}
+input{
+    font-size: 2rem;
+    width: 150px;
+    font-weight: bold;
+}
+
+#diceResult{
+    margin: 25px;
+}
+/* #diceImages{
+    width: 0.0000000001px;
+    height: 0.0000000001px;
+    max-height: 0em;
+    align-items: auto;
+} */
+/* image{
+    width: 0.0000000001px;
+    height: 0.0000000001px;
+    max-height: 0em;
+    align-items: auto;
+} */
